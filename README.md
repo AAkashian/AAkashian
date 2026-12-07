@@ -101,15 +101,15 @@ Currently working as a **Digital Specialist Engineer (AI) at Infosys**, building
 # 💼 Experience
 
 ### Digital Specialist Engineer (AI) — Infosys
-*11/2025 – Present · Bangalore*
+*07/2026 – Present · Bangalore*
 
 * Engineered end-to-end **RAG pipelines** using **LangChain** and vector databases (**Chroma / FAISS**) for semantic search and accurate question-answering over large-scale enterprise documents
 * Optimized LLM performance and cost through **prompt engineering, context window management, and model quantization**, reducing token consumption by **40%** without degrading output quality
 * Deployed **Model Context Protocol (MCP)** to streamline secure context sharing, allowing AI agents to query external tools and enterprise data at scale
 * Built **stateful, multi-agent workflows using LangGraph** with human-in-the-loop approvals, reducing manual processing time by **60%**
 
-### Software Engineer — LTIMindtree (Client: Dyson)
-*08/2024 – 11/2025 · Bengaluru*
+### Software Engineer — LTIMindtree 
+*08/2024 – 06/2026 · Bengaluru*
 
 * Developed and maintained **Spring Boot microservices** for request parsing, validation, and data enrichment
 * Integrated **RESTful/SOAP APIs** to connect modern services with legacy systems through data transformation and validation
